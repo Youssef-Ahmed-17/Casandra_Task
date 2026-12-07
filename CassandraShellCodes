@@ -1,0 +1,29 @@
+/*
+
+USE university;
+
+SELECT *
+FROM Students
+WHERE department = 'CS'
+AND semester = 'Fall'
+ORDER BY student_id DESC;
+
+CREATE MATERIALIZED VIEW IF NOT EXISTS students_by_name AS
+SELECT *
+FROM Students
+WHERE name IS NOT NULL
+AND department IS NOT NULL
+AND semester IS NOT NULL
+AND student_id IS NOT NULL
+PRIMARY KEY (
+    (name),
+    department,
+    semester,
+    student_id
+);
+
+SELECT *
+FROM students_by_name
+WHERE name = 'Ali';
+
+*/
